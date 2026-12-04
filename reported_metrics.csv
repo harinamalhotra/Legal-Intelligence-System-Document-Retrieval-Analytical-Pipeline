@@ -1,0 +1,7 @@
+evaluation_slice,model,metric,value,notes
+all_50_queries,InLegalBERT hybrid baseline,Mean Precision@5,0.028,Full baseline evaluation reported in notebook
+all_50_queries,InLegalBERT hybrid baseline,Mean MRR,0.129,Full baseline evaluation reported in notebook
+heldout_10_queries,InLegalBERT baseline,Mean Precision@5,0.04,Separate comparison cell; AILA_Q41-AILA_Q50
+heldout_10_queries,InLegalBERT baseline,Mean MRR,0.145,Separate comparison cell; AILA_Q41-AILA_Q50
+heldout_10_queries,E5-Large,Mean Precision@5,0.04,Separate comparison cell; AILA_Q41-AILA_Q50
+heldout_10_queries,E5-Large,Mean MRR,0.138,Separate comparison cell; AILA_Q41-AILA_Q50
